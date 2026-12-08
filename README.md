@@ -9,7 +9,6 @@ python -m pip install -r requirements.txt
 python demo.py --epochs 3
 ```
 
-The demo trains and evaluates on generated tensors. Case-study data, trained weights, optimization-based labels, and physical feasibility correction are not included.
 
 ## Usage
 
@@ -26,7 +25,6 @@ The demo trains and evaluates on generated tensors. Case-study data, trained wei
 
 Here, `B`, `T`, `H`, `N`, and `E` denote batch size, history length, forecast horizon, node count, and edge count; `F`, `Ff`, and `Fe` are feature dimensions.
 
-Fit scalers on training data and reuse them for validation and testing. Forecasts must be available at the prediction origin. `alpha` scales the learned graph support; both fixed supports remain active.
 
 ## References
 
